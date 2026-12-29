@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel Infinity & La’Casa Restaurant, Aligarh</title>
+<meta name="claude:search" content="Website for Hotel Infinity and La’Casa Restaurant in Center Point, Aligarh. Visitors can view rooms, menu, gaming and events, and send enquiries on WhatsApp or call. Deep plum and marigold design.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#f7f5fb;--fg:#24163a;--card:#fff;--hero:#35195c;--gold:#ffb41f;--line:#ddd5ea;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#160f22;--fg:#f1ecfa;--card:#221833;--line:#3b2d55;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#160f22;--fg:#f1ecfa;--card:#221833;--line:#3b2d55;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Figtree,system-ui,sans-serif;padding-bottom:72px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .5em}h1{font-size:clamp(2.6rem,10vw,5rem)}h2{font-size:2rem}
+a{color:inherit}.wrap,section>div{max-width:900px;margin:auto;padding:28px 18px}
+#promo{background:var(--gold);color:#24163a;text-align:center;padding:8px 14px;font-weight:600}
+nav{display:flex;gap:18px;overflow-x:auto;padding:14px 18px;white-space:nowrap;border-bottom:1px solid var(--line)}
+nav a{text-decoration:none}nav a[aria-current]{border-bottom:3px solid var(--gold)}
+.hero{background:var(--hero);color:#fff;border-radius:0 0 50% 50%/0 0 36px 36px;text-align:center}.hero>div{padding:56px 18px 72px}
+.btn{display:inline-block;background:var(--gold);color:#24163a;padding:12px 20px;border-radius:99px;font-weight:600;text-decoration:none;margin:4px}
+.alt{background:none;color:inherit;border:2px solid currentColor}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+label{display:block;margin:10px 0;font-weight:600}input,select{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+section{display:none}section.on{display:block}
+#bar{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--hero);color:#fff;padding-bottom:env(safe-area-inset-bottom,0px)}
+#bar a{text-align:center;padding:18px;font-weight:600;text-decoration:none}
+@media(min-width:700px){#bar{display:none}body{padding-bottom:0}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<div id="promo" hidden>Get 1 free mocktail on bills of ₹500+ at La’Casa, for Christmas and New Year</div>
+<nav><a href="#home">Home</a><a href="#stay">Stay</a><a href="#menu">Menu</a><a href="#play">Play & events</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+
+<section id="home">
+<header class="hero"><div><h1>Stay, dine and play at Center Point</h1><p>Hotel Infinity & La’Casa Restaurant, 1st Floor, Marris Road, near Hallmark, Aligarh</p><a class="btn" data-wa="Hi Hotel Infinity & La’Casa, I have an enquiry.">Book on WhatsApp</a><a class="btn alt" href="#menu">See the menu</a></div></header>
+<div><div class="box"><h3>Hotel Infinity</h3><p>Comfortable, private, couple-friendly rooms in central Aligarh.</p><a href="#stay">View rooms</a></div>
+<div class="box"><h3>La’Casa Restaurant</h3><p>Pizzas, burgers, momos, loaded fries, shakes and mocktails.</p><a href="#menu">See the menu</a></div>
+<div class="box"><h3>Gaming and celebrations</h3><p>A gaming zone, plus decor for birthdays, New Year and Valentine’s Day.</p><a href="#play">Plan a visit</a></div></div>
+</section>
+
+<section id="stay"><div><h2>Rooms at Hotel Infinity</h2><p>Couples are welcome. Please confirm accepted photo ID, check-in and check-out times, and the tariff with us before you arrive.</p>
+<div class="box"><h3>Check availability</h3>
+<label>Check-in<input type="date" id="in"></label><label>Check-out<input type="date" id="out"></label><label>Guests<select id="g"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<a class="btn" id="room">Ask on WhatsApp</a></div></div></section>
+
+<section id="menu"><div><h2>La’Casa menu</h2><p>Ask us for today’s prices.</p>
+<div class="row"><b>Pizzas</b><span>Farmhouse and more</span></div><div class="row"><b>Burgers</b><span>House burgers</span></div><div class="row"><b>Momos</b><span>Ask for styles</span></div><div class="row"><b>Sides</b><span>Loaded fries</span></div><div class="row"><b>Drinks</b><span>Shakes, mocktails, mojitos</span></div>
+<p><a class="btn" data-wa="Hi La’Casa Restaurant, I’d like to reserve a table. Guests: , date: , time: ">Reserve a table</a></p></div></section>
+
+<section id="play"><div><h2>Play and celebrate</h2>
+<div class="box"><h3>Gaming zone</h3><p>Bring your group. Ask us about games, timings and rates.</p><a class="btn" data-wa="Hi La’Casa, I’m enquiring about the Gaming Zone. Players: , date: ">Ask about gaming</a></div>
+<div class="box"><h3>Birthdays and anniversaries</h3><p>Table decor for your occasion.</p><a class="btn" data-wa="Hi La’Casa, I’m enquiring about birthday/anniversary decor. Guests: , date: ">Plan a party</a></div>
+<div class="box"><h3>Christmas, New Year and Valentine’s Day</h3><p>Seasonal gatherings and setups.</p><a class="btn" data-wa="Hi La’Casa, I’m enquiring about a seasonal celebration. Occasion: , guests: , date: ">Ask about setups</a></div></div></section>
+
+<section id="gallery"><div><h2>Gallery</h2><p>See rooms, food, gaming and decor on our Instagram.</p><a class="btn" href="https://instagram.com/hotelinfinityandrestaurant" target="_blank" rel="noopener">Open @hotelinfinityandrestaurant</a><p>In collaboration with @aligarh.meme.</p></div></section>
+
+<section id="contact"><div><h2>Find us</h2><p>1st Floor, SB Plaza, near Hallmark, Marris Road, Center Point, Aligarh, Uttar Pradesh</p><a class="btn" href="tel:+918267958642">Call 82679 58642</a><a class="btn alt" data-map target="_blank" rel="noopener">Open in Google Maps</a></div></section>
+
+<div id="bar"><a href="tel:+918267958642">Call</a><a data-wa="Hi, I have an enquiry.">WhatsApp</a><a data-map target="_blank" rel="noopener">Directions</a></div>
+<script>
+// Offer switch: set PROMO to false, or change the end date
+const PROMO=true, PROMO_END=new Date('2027-01-01T23:59:59+05:30');
+document.getElementById('promo').hidden=!(PROMO&&new Date()<=PROMO_END);
+const wa=t=>'https://wa.me/918267958642?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('[data-map]').forEach(a=>a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Hotel Infinity Marris Road Aligarh'));
+const $=id=>document.getElementById(id);
+function room(){$('room').href=wa(`Hi Hotel Infinity, I want to check room availability for ${$('in').value||'(date)'} to ${$('out').value||'(date)'} for ${$('g').value} guests.`);$('room').target='_blank'}
+['in','out','g'].forEach(i=>$(i).addEventListener('input',()=>{if(i==='in')$('out').min=$('in').value;room()}));room();
+function show(){const h=location.hash.slice(1),id=document.querySelector('section#'+(/^[a-z]+$/.test(h)?h:'home'))?h||'home':'home';
+document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
